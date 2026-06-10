@@ -1,0 +1,15 @@
+# Build artifacts
+*.deb
+*.build
+*.buildinfo
+*.changes
+*.dsc
+*.tar.*
+
+# Logs
+*.log
+
+# Local notes / secrets
+.env
+*.key
+*.pem
